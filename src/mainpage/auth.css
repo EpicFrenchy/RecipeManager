@@ -1,0 +1,94 @@
+/* ---------- Overlay ---------- */
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1000;
+}
+
+/* ---------- Card ---------- */
+.auth-card {
+  position: relative;
+  width: 360px;
+  max-width: 90%;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.25);
+  padding: 2.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+
+  /* pop-out animation */
+  transform: scale(0.85);
+  opacity: 0;
+  animation: pop-in 0.45s cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
+}
+
+@keyframes pop-in {
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ---------- Typography ---------- */
+.auth-title {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.75rem;
+  text-align: center;
+  color: #d45f1f;
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+/* ---------- Form Controls ---------- */
+.auth-input {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #ffdcb5;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.25s ease;
+}
+
+.auth-input:focus {
+  border-color: #d45f1f;
+}
+
+.auth-submit {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: #d45f1f;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.auth-submit:hover {
+  background: #b34e17;
+  transform: translateY(-2px);
+}
+
+/* ---------- Close "X" Button ---------- */
+.auth-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  color: #aaa;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.auth-close:hover {
+  color: #d45f1f;
+}
