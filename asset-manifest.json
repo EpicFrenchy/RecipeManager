@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/RecipeManager/static/css/main.77a61d54.css",
+    "main.js": "/RecipeManager/static/js/main.6068a881.js",
+    "static/media/tonkatsu.png": "/RecipeManager/static/media/tonkatsu.dc5574fa2185f3dda566.png",
+    "static/media/tonkotsu.jpg": "/RecipeManager/static/media/tonkotsu.c85f1f84f730dec7327d.jpg",
+    "index.html": "/RecipeManager/index.html",
+    "main.77a61d54.css.map": "/RecipeManager/static/css/main.77a61d54.css.map",
+    "main.6068a881.js.map": "/RecipeManager/static/js/main.6068a881.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.77a61d54.css",
+    "static/js/main.6068a881.js"
+  ]
+}
